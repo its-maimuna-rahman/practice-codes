@@ -6,6 +6,7 @@ yield <- c(4.2, 4.8, 4.0, 4.5, 4.4,    # Urea
            5.4, 5.9, 5.3, 5.7, 5.6)    # Mixed
 
 rice <- data.frame(treat = factor(treat), yield)
+rice
 
 tapply(rice$yield, rice$treat, mean)
 
